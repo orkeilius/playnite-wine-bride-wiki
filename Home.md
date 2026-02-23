@@ -29,6 +29,7 @@ You need to have Playnite running inside a Wine prefix. Here are some general ti
 - don't use `gamemoderun` and similar tools.
 
 You can use [this Lutris installation script](https://lutris.net/games/playnite/) (specifically the one with the "Latest version") for a semi-automatic setup.
+- **Warning** : *verify that Lutris don't use a proton version of wine*
 
 Install any library extensions you want to use with Playnite. Install this plugin from the official Playnite
 extension repository.
